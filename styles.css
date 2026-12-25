@@ -118,7 +118,7 @@ body {
     border-radius:13px;
 }
 
-/* quote container */
+/* quote-container */
 
 .quote-container {
     height: 30%;
@@ -134,4 +134,47 @@ body {
     text-align: right;
     font-weight: bold;
     font-size: 20px;
+}
+
+/* sign-up-container */
+
+.sign-up-container {
+    height: 27%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign-up {
+    width: 75%;
+    height: 50%;
+    background-color:#3b82f6;
+    display: flex;
+    color: white;
+    align-items: center;
+    padding: 0 60px;
+    border-radius: 7px;
+}
+
+.sign-up-text {
+    width:70%;
+}
+
+.sign-up-text h3 {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.sign-up-button {
+    width:30%;
+    display: flex;
+    justify-content: center;
+}
+
+.sign-up-button button {
+    background-color: transparent;
+    padding: 8px 25px;
+    border-radius: 7px;
+    color: white;
+    border: 2px solid white;
 }
