@@ -1,9 +1,12 @@
-body {
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     min-height: 100vh;
     display: flex;
-    box-sizing: border-box;
 }
 
 .page {
@@ -29,7 +32,6 @@ body {
     justify-content: space-between;
     align-items: center;
     height:18%;
-    box-sizing: border-box;
     padding: 15px 15%;
 }
 
@@ -64,7 +66,6 @@ body {
 .introduction-text h1 {
     font-weight: 900;
     font-size: 50px;
-    margin: 0;
 }
 
 .introduction-text p {
@@ -78,4 +79,59 @@ body {
     border-radius: 7px;
     font-weight: bold;
     font-size: 15px;
+}
+
+/* info-container */
+.info-container {
+    height: 35%;
+    text-align: center;
+    padding: 40px;
+    padding-bottom: 0;
+}
+
+.info-container h2{
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.info-card p{
+    width: 150px;
+}
+
+.card-image {
+    height: 150px;
+    width: 150px;
+    border: 2px solid #3b82f6;
+    border-radius:13px;
+}
+
+/* quote container */
+
+.quote-container {
+    height: 30%;
+    background-color: #e5e7eb;
+    padding: 100px;
+}
+
+.quote {
+    font-size: 35px;
+}
+
+.quote-person {
+    text-align: right;
+    font-weight: bold;
+    font-size: 20px;
 }
