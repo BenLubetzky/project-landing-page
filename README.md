@@ -1,5 +1,7 @@
 # Project landing page
 
+Find the live version here: https://benlubetzky.github.io/project-landing-page/
+
 This project is from the odin project - https://www.theodinproject.com/lessons/foundations-landing-page
 
 The purpose is to implement a design given as a photo in html and css. There is no functionality in the website.
